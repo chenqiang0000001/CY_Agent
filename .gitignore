@@ -1,0 +1,27 @@
+# 原始来源默认不进入本地 Git 历史
+/原始资料/**
+!/原始资料/README.md
+/.local/
+
+# WorkBuddy 工具内部数据与工作日志
+/.workbuddy/
+
+# 临时文件和编辑器缓存
+*.tmp
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+
+# 本地结构化数据文件（若引入 SQLite）
+*.db
+*.sqlite
+*.sqlite3
+
+# 编辑器、依赖与运行日志
+.idea/
+.vscode/
+node_modules/
+*.log
