@@ -3,6 +3,11 @@
 !/原始资料/README.md
 /.local/
 
+# 参考资料中的大型外部知识库压缩包超过 GitHub 单文件限制，仅本地留存
+/参考资料/*.zip
+/参考资料/*.tar.gz
+/参考资料/*.7z
+
 # WorkBuddy 工具内部数据与工作日志
 /.workbuddy/
 
